@@ -1,0 +1,26 @@
+{
+  "name": "Baden Crown Club",
+  "short_name": "Baden",
+  "description": "Baden Crown Club: Quiet luxury and unhurried days by the sea",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f0f5fa",
+  "theme_color": "#2b6cb0",
+  "lang": "de",
+  "dir": "ltr",
+  "orientation": "portrait-primary",
+  "categories": [
+    "travel",
+    "lifestyle",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Contact: mailto:security@badencrownclub.example
+Expires: 2027-05-27T14:15:36.570Z
+Preferred-Languages: en, de, fr
+Canonical: https://tishdxkfbskxbkkdjkcbtidbdismxb-oss.github.io/.well-known/security.txt
